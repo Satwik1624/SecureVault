@@ -1,0 +1,13 @@
+# GitHub Upload Commands
+# Run these commands after creating a repository on GitHub
+
+# Replace 'yourusername' with your actual GitHub username
+# Replace 'securevault' with your repository name
+
+git branch -M main
+git remote add origin https://github.com/yourusername/securevault.git
+git push -u origin main
+
+# Alternative if you prefer SSH (after setting up SSH keys):
+# git remote add origin git@github.com:yourusername/securevault.git
+# git push -u origin main

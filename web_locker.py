@@ -1,11 +1,11 @@
+import os
 from flask import Flask, render_template, request, redirect, url_for, session, flash, send_file
 from digital_locker import DigitalLocker
-import os
 import base64
 from werkzeug.utils import secure_filename
 
 app = Flask(__name__)
-app.secret_key = 'digital_locker_secret_key'
+app.secret_key = os.environ.get('SECRET_KEY', 'digital_locker_secret_key_change_in_production')
 locker = DigitalLocker()
 
 @app.route('/')
