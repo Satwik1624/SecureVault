@@ -2,6 +2,9 @@
 
 A modern, secure digital vault system built with Python Flask that allows users to store and retrieve files with military-grade encryption.
 
+### Visit: https://web-production-977f9.up.railway.app/
+
+
 ## ✨ Features
 
 - **🎨 Modern UI**: Beautiful, minimalistic interface with Inter font
@@ -14,36 +17,6 @@ A modern, secure digital vault system built with Python Flask that allows users 
   - Individual user directories for complete data isolation
 - **📱 Responsive Design**: Works perfectly on desktop and mobile
 - **☁️ Easy Deployment**: Ready-to-deploy with multiple hosting options
-
-## 🚀 Quick Start
-
-### Local Development
-```bash
-# Install dependencies
-pip install -r requirements.txt
-
-# Run the application
-python web_locker.py
-```
-Visit: http://localhost:5000
-
-### 🌐 Deploy to Cloud
-
-#### Heroku
-```bash
-heroku create your-securevault-app
-git push heroku main
-heroku open
-```
-
-#### Railway
-1. Connect your GitHub repo at https://railway.app
-2. Deploy automatically
-
-#### Render
-1. Connect repo at https://render.com
-2. Build: `pip install -r requirements.txt`
-3. Start: `python app.py`
 
 ## 🎯 Usage
 
@@ -59,7 +32,6 @@ heroku open
 - **Encryption**: Cryptography (Fernet)
 - **Frontend**: HTML5, CSS3, Vanilla JavaScript
 - **Fonts**: Inter (Google Fonts)
-- **Deployment**: Gunicorn, Heroku/Railway/Render ready
 
 ## 🛡️ Security Features
 
@@ -71,21 +43,22 @@ heroku open
 
 ## 📱 Screenshots
 
-### Light Mode
+<img width="1047" height="641" alt="Screenshot 2025-08-13 165408" src="https://github.com/user-attachments/assets/7c6c6ee9-05a0-4bc2-8e98-9c00908e90f4" />
+
+<img width="1073" height="645" alt="Screenshot 2025-08-13 165456" src="https://github.com/user-attachments/assets/33ee3e3c-1234-4374-a158-2b5e9a08530f" />
+
+
+## Light Mode
+<img width="1365" height="642" alt="Screenshot 2025-08-13 165537" src="https://github.com/user-attachments/assets/7f6297c7-9227-410c-988e-a32ae91dcd9a" />
+
 - Clean, modern interface with gradient backgrounds
 - Intuitive file management with card-based layout
 
-### Dark Mode
+## Dark Mode
+<img width="1362" height="640" alt="Screenshot 2025-08-13 165334" src="https://github.com/user-attachments/assets/73513966-be8d-4f41-98a6-0dc4ebbc2b74" />
+
 - Eye-friendly dark theme with smooth transitions
 - Consistent design language across all pages
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create your feature branch
-3. Commit your changes
-4. Push to the branch
-5. Open a Pull Request
 
 ---
 
